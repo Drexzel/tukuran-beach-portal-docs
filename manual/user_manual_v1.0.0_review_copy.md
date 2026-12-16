@@ -1,11 +1,10 @@
-# Beach Tourism Portal User Manual — Review Baseline (v1.0.0)
+# Beach Tourism Portal User Manual — Revised Edition (v1.0.1)
 
-- **Table 2 (p. iv):** `**Bold text` formatting placeholder.
-- **VMGO (p. v):** `Resilent`, broken hyphenation (`inclu- / -sive`), lowercase `Zamboanga del sur`.
-- **Table of Contents (pp. vii-viii):** Page numbers shifted by +1 from Sec. 3.1.8 onward.
-- **Sec. 3.1.9 (pp. 16-18):** Documents Local and Foreign walk-in guest types.
-- **Sec. 3.2.2.5 (p. 26):** Instructs operator to click Check In on arrival date.
-- **Sec. 3.2.3.1 (p. 27):** Step 2 instructs clicking Retrieve Existing QR Code.
-- **Sec. 3.2.3.2 (p. 29):** Summarizes visitor records on Dashboard only.
-- **Sec. 3.3.4 (p. 43):** Mentions SMS Notifications tab without instructions; Fig. 63 shows 3 tabs.
-- **Sec. 3.3.7 (p. 45):** Refers to Export Excel; Reservation Statistics omits Expired.
+- **Table 2 (p. iv) [Updated F5]:** Removed raw markdown `**Bold text` and applied proper bold formatting.
+- **VMGO (p. v) [Updated F5]:** Fixed spelling (`Resilient`), broken hyphenation, and capitalization (`Zamboanga del Sur`).
+- **Table of Contents (pp. vii-viii) [Updated F5]:** Regenerated page numbers so Sec. 3.1.8 through Glossary match actual footer pages.
+- **Table 8 Layout (p. 15) [Updated F5]:** Repositioned the Smart Recommendation `NOTE` box cleanly under Sec. 3.1.6.
+- **Sec. 3.1.9 & 3.2.3.2 [Updated F3]:** Added **Mixed** guest type and **Walk-in Record / Today's Walk-ins** guide.
+- **Sec. 3.2.2.5 & 3.3.4 [Updated F4]:** Clarified same-day **Check In** visibility and documented **SMS Notifications (PhilSMS)**.
+- **Sec. 3.2.3.1 & 3.3.7 [Updated F2, F1]:** Clarified **Generate QR Code** first-time flow and `.csv` export / **Expired** status.
+- **Revision History & Maintenance Protocol [Updated F5]:** Added v1.0.1 changelog and release synchronization rules.
